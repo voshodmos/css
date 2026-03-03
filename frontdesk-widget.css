@@ -1,0 +1,309 @@
+/* ====== Montserrat from YOUR host (no Google Fonts) ====== */
+@font-face {
+    font-family: "Montserrat";
+    src: url("https://twinart.github.io/test-css/fonts/montserrat-regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("https://twinart.github.io/test-css/fonts/montserrat-600.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("https://twinart.github.io/test-css/fonts/montserrat-700.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
+  
+  * { font-family: "Montserrat", sans-serif !important; }
+  
+  /* ====== Form background ====== */
+  .b-start {
+    background: #f7f8ff !important;
+    box-shadow: none !important;
+    padding: 18px 16px !important;
+    border-radius: 12px;
+  }
+  
+  .b-start .b-start__filter-field.b-start__filter-field--hotels,
+  .b-start .b-start__filter-field.b-start__filter-field--hotels * {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  /* ====== Center the whole row ====== */
+  .b-start__filter-field {
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+  
+    display: flex !important;
+    align-items: flex-end !important;
+    justify-content: center !important;
+    gap: 24px !important;
+  
+    flex-wrap: wrap !important;
+  }
+  
+  /* ====== Each field: label on top ====== */
+  .b-start__field {
+    margin: 0 !important;
+    width: auto !important;
+  
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  
+    min-width: 240px;
+  }
+  
+  /* убираем старую “узкую” ширину лейбла слева */
+  .b-start__field-label {
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  
+    text-align: left;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    color: #111827 !important;
+  }
+  
+  /* ====== Inputs ====== */
+  .b-select-ghost {
+    height: 44px !important;
+    padding: 10px 44px 10px 14px !important;
+    border-radius: 10px !important;
+  
+    background: #ffffff !important;
+    border: 1px solid #e4e7f7 !important;
+    box-shadow: none !important;
+  }
+  
+  .b-select-ghost-content {
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    color: #111827 !important;
+  }
+  
+  /* arrow */
+  .b-select-ghost:after {
+    content: "" !important;
+    width: 18px !important;
+    height: 18px !important;
+    position: absolute !important;
+    right: 14px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 9L12 15L18 9' stroke='%23506097' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain !important;
+  }
+  
+  /* ====== Button ====== */
+  .s-btn--primary,
+  .b-start .s-btn--primary {
+    height: 44px !important;
+    padding: 0;
+    width: auto;
+    border-radius: 100px !important;
+  
+    background: #506097 !important;
+    color: #ffffff !important;
+    border: 20px solid transparent !important;
+  
+    font-weight: 500;
+    font-size: 14px !important;
+  }
+  
+  .s-btn--primary:hover,
+  .b-start .s-btn--primary:hover {
+    filter: brightness(0.92) !important;
+  }
+
+  .s-btn--primary, .b-result-item__view-more-btn {
+    background: #506097;
+    color: #fff;
+    border-radius: 100px;
+  }
+  .s-btn--primary:hover, .b-result-item__view-more-btn:hover {
+    background: #506097;
+    opacity: 0.8;
+  }
+
+  .b-filter {
+    border-radius: 20px;
+  }
+
+  .b-result-item {
+    border-radius: 20px;
+  }
+
+  .b-result-item__images {
+    border-radius: 20px;
+  }
+
+  .b-result-item__name {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 400;
+  }
+
+  .b-result-item__main-option {
+    font-weight: 400;
+  }
+
+  .b-result-item__view-more-btn {
+    height: 44px;
+    font-weight: 500;
+  }
+
+  .b-cart__auth {
+    border-radius: 100px;
+    background: #506097;
+  }
+
+  .b-cart__auth:hover {
+    background: #506097;
+    opacity: 0.8;
+  }
+
+  .b-tariff-description__title {
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+
+  .b-input-spinner input {
+    border-radius: 10px;
+  }
+
+  .select2-container .select2-selection {
+    border-radius: 10px;
+  }
+
+  .price-variants .nights {
+    font-weight: 500;
+  }
+
+  .price-variants .price .amount {
+    font-weight: 500;
+  }
+
+  .b-filter__title {
+    font-weight: 500;
+  }
+
+  /* Иконка «Покупатель» — делаем белой через filter */
+  .icon-buyer {
+    filter: brightness(0) invert(1) !important;
+  }
+
+  .l-panel2__title-icon {
+    background: #506097;
+    border-radius: 100px;
+  }
+
+  .l-panel2__title [class*="icon-"] {
+    filter: brightness(0) invert(1);
+  }
+
+  .l-panel2 {
+    border-radius: 20px;
+  }
+
+  .b-cart__content {
+    border-radius: 20px;
+  }
+
+  .l-progress {
+    border-bottom-right-radius: 20px;
+  }
+
+  .l-progress .shaddow {
+    border-bottom-right-radius: 20px;
+  }
+
+  input[type="text"], input[type="password"] {
+    border-radius: 10px;
+  }
+
+  h1, .b-heading, .b-pay-method__title, .b-pay-method__price {
+    font-weight: 500;
+  }
+
+  .l-panel2__title-text {
+    font-weight: 500;
+  }
+
+  .state-step-3 .step-1, .state-step-3 .step-2, .state-step-3 .step-3 {
+    font-weight: 500;
+  }
+
+  .b-cart__total-value {
+    font-weight: 500;
+  }
+
+  .l-progress.state-step-3 .step-2 {
+    width: 30%;
+  }
+
+  .l-progress.state-step-3 {
+    background-position-x: calc(70% + 112px);
+    background: #fff;
+  }
+
+  body {
+    background: #f7f8ff;
+  }
+
+  .price-variants .s-btn--primary {
+    background-image: linear-gradient(0turn, rgba(244, 170, 135, 1) 0%, rgba(183, 82, 34, 1) 66%, rgba(244, 170, 135, 1) 75%) !important;
+    border-style: none !important;
+    padding: 0 16px;
+    letter-spacing: 1.5px;
+    box-shadow: 0px 2px 3px rgba(0, 11, 48, 0.25) !important;
+  }
+
+  .price-variants .s-btn--primary:hover {
+    opacity: 1;
+  }
+
+  textarea {
+    border-radius: 10px;
+  }
+
+  .order .b-single-field__title {
+    min-width: 100px;
+  }
+
+  .b-pay-method .s-btn {
+    background-image: linear-gradient(0turn, rgba(244, 170, 135, 1) 0%, rgba(183, 82, 34, 1) 66%, rgba(244, 170, 135, 1) 75%) !important;
+    border-style: none !important;
+    padding: 0px 16px;
+    letter-spacing: 1.5px;
+    box-shadow: 0px 2px 3px rgba(0, 11, 48, 0.25) !important;
+    width: auto;
+  }
+
+  .select2-container .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: #f7f8ff;
+  }
+
+  /* Если нужны разные иконки для 1-го и 2-го тарифа — раскомментируйте и подставьте URL:
+  .b-result-item_tariff .b-discount:nth-of-type(1) { background-image: url("иконка_стандарт.png") !important; }
+  .b-result-item_tariff .b-discount:nth-of-type(2) { background-image: url("иконка_выгодный.png") !important; }
+  */
+
+  /* ====== Mobile ====== */
+  @media (max-width: 760px) {
+    .b-start__field { min-width: 0; flex: 1 1 100%; }
+    .b-start__submit-field { width: 100%; }
+    .s-btn--primary { width: 100% !important; }
+  }
